@@ -1,0 +1,4 @@
+2026-12-02 20:39:57 - FAILED: User 'first user' already exists
+2026-12-02 20:40:13 - FAILED: User 'anita' already exists
+2026-12-02 20:40:52 - FAILED: User 'a' already exists
+2026-12-02 20:45:32 - SUCCESS: Deleted user 'a'
