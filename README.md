@@ -42,3 +42,11 @@ Phase 2: Core Scripting — Implement user/group creation, password management, 
 Phase 3: Logging & Reporting — Integrate logger for audit trails and who/last for reporting.
 Phase 4: Enhancements — Add menu-driven UI, input validation/error handling, and email alerts.
 
+
+Contributors
+Shina Katoch
+Shwet Diwedi
+Soumya Ranjan
+
+💿Acknowledgment
+L&T EduTech provided the needed coursework for this group project.
